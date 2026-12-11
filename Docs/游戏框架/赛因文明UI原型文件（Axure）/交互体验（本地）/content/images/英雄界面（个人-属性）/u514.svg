@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="46px" height="26px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient cx="919" cy="172" r="23" gradientTransform="matrix(-1 0 -0 -0.5652173913043478 1838 269.2173913043478 )" gradientUnits="userSpaceOnUse" id="RadialGradient106">
+      <stop id="Stop107" stop-color="#d79712" offset="0" />
+      <stop id="Stop108" stop-color="#846103" offset="1" />
+    </radialGradient>
+  </defs>
+  <g transform="matrix(1 0 0 1 -896 -159 )">
+    <path d="M 896.5 164  A 4.5 4.5 0 0 1 901 159.5 L 937 159.5  A 4.5 4.5 0 0 1 941.5 164 L 941.5 180  A 4.5 4.5 0 0 1 937 184.5 L 901 184.5  A 4.5 4.5 0 0 1 896.5 180 L 896.5 164  Z " fill-rule="nonzero" fill="url(#RadialGradient106)" stroke="none" />
+    <path d="M 896.5 164  A 4.5 4.5 0 0 1 901 159.5 L 937 159.5  A 4.5 4.5 0 0 1 941.5 164 L 941.5 180  A 4.5 4.5 0 0 1 937 184.5 L 901 184.5  A 4.5 4.5 0 0 1 896.5 180 L 896.5 164  Z " stroke-width="1" stroke="#797979" fill="none" />
+  </g>
+</svg>
